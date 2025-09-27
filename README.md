@@ -4,7 +4,7 @@ Here in this article we will try to implement a python flask application to get 
 
 ## What is GitStats
 
-gitstats is utility that helps in generating statistics from git repositories. It provides developers with useful information on the activities that are carried out within a particular git repositories by multiple developers. Currently it only supports generating the output in HTML format with tables and graphs.
+[gitstats](https://github.com/dmitryn/GitStats) is utility that helps in generating statistics from git repositories. It provides developers with useful information on the activities that are carried out within a particular git repositories by multiple developers. Currently it only supports generating the output in HTML format with tables and graphs.
 
 ## GitStats Features
 
