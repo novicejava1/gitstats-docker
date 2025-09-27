@@ -1,4 +1,4 @@
-# How to extract Git statistics from git respositories
+# How to extract Git statistics from git repositories
 
 Here in this article we will try to implement a python flask application to get GitHub repository git statistics by leveraging gitstats utility.
 
