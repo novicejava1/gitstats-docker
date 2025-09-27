@@ -1,0 +1,22 @@
+### Get List of repositories
+GET http://127.0.0.1:8080/repos/novicejava1
+
+### Clone a repository
+POST http://127.0.0.1:8080/clone
+Content-Type: application/json
+
+{
+  "repo_name": "alerta-contrib",
+  "clone_url": "https://github.com/novicejava1/alerta-contrib.git"
+}
+
+### Generate gitstats for repository
+POST http://127.0.0.1:8080/gitstats
+Content-Type: application/json
+
+{
+  "repo_name": "alerta-contrib"
+}
+
+### Validate gitstats report for repository
+GET http://127.0.0.1:8080/report/alerta-contrib/index.html
